@@ -132,6 +132,12 @@ fellowships:
 # end each period with the year. Entries with no date go last, with period "",
 # and appear under "Other". The header link hides while this list is empty.
 awards:
+  - period: "15 Nov 2026"
+    title: "Certificate of Appreciation"
+    detail: "Session Co-Chair, panel discussion “Beyond the Hype: Emerging Technologies Shaping Tomorrow”"
+  - period: "15 Nov 2026"
+    title: "Certificate of Appreciation"
+    detail: "Organizer, Research Poster Presentation 2026"
   - period: "25 Jul 2026"
     title: "Certificate of Appreciation and Crest"
     detail: "Organizing Co-Chair, AI Innovation Hackathon 2026: From Learning to Impact. Department of CSE, Daffodil International University"
