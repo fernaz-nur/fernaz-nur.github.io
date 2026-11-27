@@ -11,12 +11,26 @@
 #       - label: "BSS News report"
 #         url: "https://..."
 
+- period: "Fall 2026"
+  title: "RME Orientation Fall 2026"
+  detail: "Spoke to the newly admitted students as Associate Dean, Faculty of Science and Information Technology. Department of Robotics and Mechatronics Engineering, Daffodil International University"
+  links:
+    - label: "Event video"
+      url: "https://www.facebook.com/reel/1720952762917213"
+
 - period: "11 Oct 2026"
   title: "Machine Learning from Zero to Hands-On Bootcamp 2026"
   detail: "Chief Guest, Day 1: Foundations of Machine Learning. DIU Quantum Computing Research & Development Center, Daffodil International University"
   links:
     - label: "Event post"
       url: "https://www.facebook.com/diuqcrc/posts/pfbid02rQzUvvCLZt2gHgRgpdmo4eRU4EJmucqqqYtyxgbSV78j1UdB6owTezmjBtUdT74il"
+
+- period: "9–10 Oct 2026"
+  title: "IEEE COMPAS 2026"
+  detail: "Session Chair, by invitation of the General Chair. IEEE International Conference on Computing, Applications and Systems, organized by the IEEE Computer Society Bangladesh Chapter and the Department of CSE, University of Dhaka"
+  links:
+    - label: "BSS News report on the conference"
+      url: "https://www.bssnews.net/news/433022"
 
 - period: "6 Oct 2026"
   title: "AI DEV FEST 2026: Opening Ceremony"
