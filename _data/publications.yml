@@ -19,6 +19,14 @@
 #
 # Keep the two-space indent, and keep the quotation marks around text values.
 
+- title: "A systematic review of advances in spatiotemporal machine learning for road traffic accident prediction in developing countries"
+  authors: "Fernaz Narin Nur, Avi Mondal, Sarbajit Paul Bappy, Md. Hasanuzzaman Dipu, Nazmun Nessa Moon"
+  venue: "Discover Artificial Intelligence, Volume 6, Article 1724, 2026"
+  year: 2026
+  type: Journal
+  image: "assets/publications/2026-a-systematic-review-of-advances-in.svg"
+  doi: "10.1007/s44163-026-02476-6"
+
 - title: "A comprehensive dataset of rice leaf images for disease detection using machine learning"
   authors: "Afif Hasan, Tanvir Almas Layes, Arafat Sahin Afridi, Shakhawath Hossain Rifat, Fernaz Narin Nur, Nazmun Nessa Moon"
   venue: "Data in Brief, Volume 62, 2025, 111977"
